@@ -1,0 +1,41 @@
+CODEMAP DIFF REPORT
+===================
+Date: 2026-02-12
+Previous version: NONE (first generation)
+Change percentage: 100% (new)
+
+FILES GENERATED
+---------------
+docs/CODEMAPS/architecture.md  — System overview, layer diagram, dependency flow, data flow
+docs/CODEMAPS/backend.md       — 8 source files, dependency graph, every class/method, API routes
+docs/CODEMAPS/frontend.md      — 6 source files, component tree, state shape, E2E test journeys
+docs/CODEMAPS/data.md          — Zod schemas, storage shapes, API response format, relationships
+
+SOURCE FILES ANALYZED
+---------------------
+Backend (8):
+  src/server.js           7 lines
+  src/app.js             66 lines
+  src/errors.js          21 lines
+  src/validators.js      34 lines
+  src/middleware.js       32 lines
+  src/noteService.js     70 lines
+  src/folderRepository.js 44 lines
+  src/noteRepository.js  75 lines
+
+Frontend (6):
+  frontend/src/main.jsx        10 lines
+  frontend/src/App.jsx        146 lines
+  frontend/src/FolderSidebar.jsx 45 lines
+  frontend/src/NoteList.jsx    39 lines
+  frontend/src/NoteForm.jsx   100 lines
+  frontend/src/api.js          42 lines
+
+Tests (3):
+  __tests__/folders.test.js     7 tests
+  __tests__/notes.test.js      17 tests
+  frontend/tests/e2e/note-app.spec.js  17 tests
+
+TOTAL: 14 source files (~510 lines) + 3 test files (41 tests)
+
+APPROVAL: Not required (first generation, no previous version to diff against)
